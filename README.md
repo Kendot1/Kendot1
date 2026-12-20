@@ -36,7 +36,7 @@
 <tr>
 <td width="50%" valign="top">
 
-<h3>◈ A little about me</h3>
+<h3>👋 A little about me</h3>
 
 <p>
 Hey there! I'm <b>Kenneth</b>, also known as 
@@ -68,7 +68,7 @@ const kenneth = {
 };
 </pre>
 
-<h3>⚡ Things I love building</h3>
+<h3>🛠️ Things I love building</h3>
 
 <ul>
   <li>Intelligent AI applications</li>
@@ -78,7 +78,7 @@ const kenneth = {
   <li>Predictive machine learning models</li>
 </ul>
 
-<h3>🏆 Little wins, big milestones</h3>
+<h3>🏅 Little wins, big milestones</h3>
 
 <ul>
   <li>🥇 CodeFest Database Champion 2026</li>
@@ -90,52 +90,26 @@ const kenneth = {
 
 <td width="50%" valign="top">
 
-<h3>◈ My developer toolbox</h3>
-
-<b>▪ Programming Languages</b>
+<h3>🧰 My developer toolbox</h3>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=py,ts,js,html,css&theme=dark&perline=6" alt="Programming languages" />
-</p>
-
-<b>▪ Frontend Development</b>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,materialui,threejs&theme=dark&perline=6" alt="Frontend technologies" />
-</p>
-
-<b>▪ Backend &amp; Databases</b>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,supabase,postgres,mysql,mongodb&theme=dark&perline=6" alt="Backend and databases" />
+  <img src="https://skillicons.dev/icons?i=py,ts,js,html,css,react,nextjs,vite,tailwind,materialui,threejs,nodejs,express,supabase,postgres,mysql,mongodb,pytorch,git,github,vercel,vscode,pycharm,pnpm&theme=dark&perline=6" alt="Python, TypeScript, JavaScript, HTML, CSS, React, Next.js, Vite, Tailwind CSS, Material UI, Three.js, Node.js, Express, Supabase, PostgreSQL, MySQL, MongoDB, PyTorch, Git, GitHub, Vercel, VS Code, PyCharm, pnpm" />
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Hono-0F172A?style=flat-square&logo=hono&logoColor=white" alt="Hono" />
-  <img src="https://img.shields.io/badge/SQL-1D4ED8?style=flat-square&logoColor=white" alt="SQL" />
-</p>
-
-<b>▪ Artificial Intelligence &amp; ML</b>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=pytorch&theme=dark" alt="PyTorch" />
   <img height="48" src="https://cdn.simpleicons.org/numpy/3B82F6" alt="NumPy" />
   <img height="48" src="https://cdn.simpleicons.org/pandas/64748B" alt="Pandas" />
 </p>
 
 <p>
+  <img src="https://img.shields.io/badge/Hono-0F172A?style=flat-square&logo=hono&logoColor=white" alt="Hono" />
+  <img src="https://img.shields.io/badge/SQL-1D4ED8?style=flat-square&logoColor=white" alt="SQL" />
   <img src="https://img.shields.io/badge/LightGBM-0369A1?style=flat-square&logoColor=white" alt="LightGBM" />
   <img src="https://img.shields.io/badge/LSTM-1D4ED8?style=flat-square&logoColor=white" alt="LSTM" />
   <img src="https://img.shields.io/badge/Machine_Learning-334155?style=flat-square" alt="Machine Learning" />
 </p>
 
-<b>▪ Development &amp; Deployment</b>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vercel,vscode,pycharm,pnpm&theme=dark&perline=6" alt="Development tools" />
-</p>
-
-<h3>⚡ Currently growing in</h3>
+<h3>🌱 Currently growing in</h3>
 
 <ul>
   <li>AI Agents &amp; Autonomous Systems</li>
