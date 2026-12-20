@@ -1,174 +1,103 @@
-
-<!-- ═══════════ HEADER ═══════════ -->
-
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:38BDF8&height=120&section=header&text=Kenneth%20Bitun&fontSize=38&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40" alt="Kenneth Bitun" />
-</p>
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=650&height=35&lines=Computer+Science+Student;AI+Engineer;Full-Stack+Developer;Generative+AI+Enthusiast" alt="Professional roles" />
+  <img src="./assets/profile-banner.svg" width="100%" alt="Kenneth Bitun: AI engineering, Computer Science and full-stack development" />
 </p>
 
 <p align="center">
-  <a href="https://kennethbitun.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/kennethbitun/">
-    <img src="https://img.shields.io/badge/LinkedIn-1D4ED8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://www.facebook.com/kendotxz">
-    <img src="https://img.shields.io/badge/Facebook-2563EB?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
-  </a>
-  <a href="https://www.instagram.com/kendotxz/">
-    <img src="https://img.shields.io/badge/Instagram-0369A1?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="mailto:kennethbitun344@gmail.com">
-    <img src="https://img.shields.io/badge/Email-334155?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+  <a href="https://kennethbitun.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0F172A?style=flat-square&amp;logo=vercel&amp;logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/kennethbitun/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-1D4ED8?style=flat-square&amp;logo=linkedin&amp;logoColor=white" /></a>
+  <a href="mailto:kennethbitun344@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-334155?style=flat-square&amp;logo=gmail&amp;logoColor=white" /></a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Kendot1&style=flat-square&color=2563EB&label=Profile+Views" alt="Profile views" />
-</p>
+## 👋 A little about me
 
-<!-- ═══════════ ABOUT & TECH STACK ═══════════ -->
+Hey, I'm **Kenneth Bitun**, also known as **Kendotxz**. I'm a Computer Science student in the Philippines who enjoys building intelligent software and full-stack applications. I'm particularly interested in making AI systems useful, reliable, and grounded in real data.
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-
-<h3>◈ A little about me</h3>
-
-<p>
-Hey there! I'm <b>Kenneth</b>, also known as 
-<b>Kendotxz</b> ツ
-</p>
-
-<p>
-A Computer Science student passionate about artificial intelligence, 
-full-stack development, and building software that actually makes a difference.
-</p>
-
-<p>
-I enjoy turning complex problems into intelligent, 
-functional, and beautifully crafted applications.
-</p>
-
-<pre>
+```ts
 const kenneth = {
   alias: "Kendotxz",
-  location: "Philippines 🇵🇭",
-  education: "Computer Science",
-  interests: [
-    "Artificial Intelligence",
-    "Full-Stack Development",
-    "Software Engineering"
-  ],
-  status: "Always building",
-  bugs: "It's a feature, trust me"
-};
-</pre>
+  focus: ["AI engineering", "Machine learning", "Full-stack"],
+  currentlyLearning: ["AI agents", "RAG", "Software architecture"],
+  mindset: "Build with curiosity. Ship with evidence.",
+  debugging: "It's a feature, trust me.",
+} as const;
+```
 
-<h3>⚡ Things I love building</h3>
+## ◈ Projects I'm building
 
-<ul>
-  <li>Intelligent AI applications</li>
-  <li>Autonomous agents &amp; automation</li>
-  <li>Full-stack web applications</li>
-  <li>Reliable backend systems</li>
-  <li>Predictive machine learning models</li>
-</ul>
+| Project | What it explores |
+| --- | --- |
+| [**FOODCAST**](https://github.com/Kendot1/FOODCAST) · Thesis | Agricultural price forecasting, time-series machine learning, data pipelines, and forecast visualization. |
+| [**Fatimania**](https://github.com/Kendot1/fatimania) · Campus platform | Student collaboration, privacy-conscious product design, authentication and account management. |
+| [**Supremo Barbers**](https://github.com/Kendot1/Supremo_Barbers) · Full-stack | A barbershop booking and management web application. |
+| [**Engineering Agent Skills**](https://github.com/Kendot1/engineering-agent-skills) · Open source | Reusable agent guidance for planning, implementing, testing, and reviewing software. |
+| [**GitHub Skill Discovery**](https://github.com/Kendot1/github-skill-discovery) · Open source | Finding and reviewing commit-pinned agent skills before installation and packaging. |
 
-<h3>🏆 Little wins, big milestones</h3>
+<sub>These projects are at different stages of development. Explore the repositories for their current status, setup instructions and verification notes.</sub>
 
-<ul>
-  <li>🥇 CodeFest Database Champion 2026</li>
-  <li>🏅 CodeChum Grand Finalist, 4th Place</li>
-  <li>🎓 Consistent Dean's Lister</li>
-</ul>
+## ◈ My developer toolbox
 
-</td>
+<details open>
+<summary><b>AI &amp; machine learning</b></summary>
 
-<td width="50%" valign="top">
+<br />
 
-<h3>◈ My developer toolbox</h3>
+- Python, PyTorch, LightGBM, LSTM
+- NumPy, pandas, data preprocessing and time-series evaluation
+- LLM integration, agent workflows and retrieval-augmented generation
 
-<b>▪ Programming Languages</b>
+<img src="https://skillicons.dev/icons?i=py,pytorch&amp;theme=dark" alt="Python and PyTorch" />
 
-<p>
-  <img src="https://skillicons.dev/icons?i=py,ts,js,html,css&theme=dark&perline=6" alt="Programming languages" />
-</p>
+</details>
 
-<b>▪ Frontend Development</b>
+<details>
+<summary><b>Frontend &amp; product design</b></summary>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,materialui,threejs&theme=dark&perline=6" alt="Frontend technologies" />
-</p>
+<br />
 
-<b>▪ Backend &amp; Databases</b>
+TypeScript, JavaScript, React, Next.js, Vite, Tailwind CSS, Material UI, HTML/CSS and Three.js.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,supabase,postgres,mysql,mongodb&theme=dark&perline=6" alt="Backend and databases" />
-</p>
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,tailwind,html,css&amp;theme=dark&amp;perline=8" alt="Selected frontend tools" />
 
-<p>
-  <img src="https://img.shields.io/badge/Hono-0F172A?style=flat-square&logo=hono&logoColor=white" alt="Hono" />
-  <img src="https://img.shields.io/badge/SQL-1D4ED8?style=flat-square&logoColor=white" alt="SQL" />
-</p>
+</details>
 
-<b>▪ Artificial Intelligence &amp; ML</b>
+<details>
+<summary><b>Backend, data &amp; tooling</b></summary>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=pytorch&theme=dark" alt="PyTorch" />
-  <img height="48" src="https://cdn.simpleicons.org/numpy/3B82F6" alt="NumPy" />
-  <img height="48" src="https://cdn.simpleicons.org/pandas/64748B" alt="Pandas" />
-</p>
+<br />
 
-<p>
-  <img src="https://img.shields.io/badge/LightGBM-0369A1?style=flat-square&logoColor=white" alt="LightGBM" />
-  <img src="https://img.shields.io/badge/LSTM-1D4ED8?style=flat-square&logoColor=white" alt="LSTM" />
-  <img src="https://img.shields.io/badge/Machine_Learning-334155?style=flat-square" alt="Machine Learning" />
-</p>
+Node.js, Express, Hono, SQL, Supabase, PostgreSQL, MySQL, MongoDB, Git, GitHub, pnpm and Vercel. I care about reproducible builds, defensive security checks, and developer-friendly documentation.
 
-<b>▪ Development &amp; Deployment</b>
+<img src="https://skillicons.dev/icons?i=nodejs,express,supabase,postgres,mysql,mongodb,git,github&amp;theme=dark&amp;perline=8" alt="Selected backend and development tools" />
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vercel,vscode,pycharm,pnpm&theme=dark&perline=6" alt="Development tools" />
-</p>
+</details>
 
-<h3>⚡ Currently growing in</h3>
+## ◈ How I approach engineering
 
-<ul>
-  <li>AI Agents &amp; Autonomous Systems</li>
-  <li>Retrieval-Augmented Generation (RAG)</li>
-  <li>LLM Integration &amp; Applications</li>
-  <li>Scalable Software Architecture</li>
-</ul>
+`Plan` → `Build` → `Test` → `Review` → `Iterate`
 
-</td>
-</tr>
-</table>
+Good software is not just a convincing demo. I want the underlying data, behavior, and tests to hold up when someone actually uses it.
 
-<!-- ═══════════ PHILOSOPHY ═══════════ -->
+<details>
+<summary><b>Little wins, big milestones</b></summary>
 
-<div align="center">
+<br />
 
-### ◈ My little philosophy
+- 🥇 CodeFest Database Champion 2026
+- 🏅 CodeChum Grand Finalist, 4th Place
+- 🎓 Consistent Dean's Lister
 
-<i>
-Curiosity drives learning.<br/>
-Engineering turns it into impact.
-</i>
+</details>
 
-**Eat. Sleep. Code. Debug. Repeat.**
+<details>
+<summary><b>More ways to connect</b></summary>
 
-`(⌐■_■)`
+<br />
 
-<sub>Made with curiosity, caffeine &amp; code.</sub>
+[Facebook](https://www.facebook.com/kendotxz) · [Instagram](https://www.instagram.com/kendotxz/)
 
-</div>
-
-<!-- ═══════════ FOOTER ═══════════ -->
+</details>
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:38BDF8&height=80&section=footer" alt="Footer" />
+  <b>Curiosity drives learning. Engineering turns it into impact.</b><br />
+  <sub>Made with curiosity, caffeine &amp; code. (⌐■_■)</sub>
 </p>
