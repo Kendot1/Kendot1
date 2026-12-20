@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="title desc">
+  <title id="title">Kenneth Bitun — AI engineering and computer science</title>
+  <desc id="desc">A navy and cyan profile banner with a small diagram connecting data, models, APIs and interfaces.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#112645"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" x2="1">
+      <stop stop-color="#2563eb"/><stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#b7d9ff" stroke-opacity=".055"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="1198" height="298" rx="24" fill="url(#bg)" stroke="#365271" stroke-width="2"/>
+  <rect x="2" y="2" width="1196" height="296" rx="23" fill="url(#grid)"/>
+  <path d="M0 24Q0 0 24 0H1176Q1200 0 1200 24" fill="none" stroke="url(#edge)" stroke-width="5"/>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+    <circle cx="55" cy="49" r="5" fill="#38bdf8"/>
+    <text x="70" y="55" fill="#93c5fd" font-size="16" letter-spacing="2.5">KENDOTXZ / DEVELOPER PROFILE</text>
+    <text x="50" y="130" fill="#f8fafc" font-size="58" font-weight="700">KENNETH BITUN</text>
+    <text x="54" y="171" fill="#cbd5e1" font-size="23">AI engineering · Computer Science · Full-stack</text>
+    <path d="M54 194H627" stroke="#38577a" stroke-width="1"/>
+    <text x="54" y="235" font-size="19" fill="#67e8f9">&gt; Build with curiosity. Ship with evidence.</text>
+    <text x="54" y="265" font-size="14" fill="#94a3b8">BASED IN THE PHILIPPINES</text>
+  </g>
+  <g transform="translate(701 50)" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16">
+    <rect width="450" height="200" rx="16" fill="#0d1728" stroke="#325277"/>
+    <text x="24" y="33" fill="#94a3b8" font-size="13" letter-spacing="2">SYSTEMS I LIKE TO BUILD</text>
+    <g stroke="#476785" stroke-width="1.5" fill="none">
+      <path d="M104 91H159M266 91H321M217 123V142"/>
+      <path d="M150 86L158 91 150 96M312 86L320 91 312 96M212 134L217 142 222 134"/>
+    </g>
+    <g stroke-width="1.3">
+      <rect x="24" y="62" width="80" height="58" rx="8" fill="#132741" stroke="#3b82f6"/>
+      <rect x="159" y="59" width="107" height="64" rx="8" fill="#16364d" stroke="#67e8f9"/>
+      <rect x="321" y="62" width="105" height="58" rx="8" fill="#132741" stroke="#3b82f6"/>
+      <rect x="159" y="143" width="107" height="35" rx="8" fill="#132741" stroke="#3b82f6"/>
+    </g>
+    <g text-anchor="middle">
+      <text x="64" y="99" fill="#bfdbfe">DATA</text>
+      <text x="212.5" y="87" fill="#f0fdff" font-weight="700">MODEL</text>
+      <text x="212.5" y="107" fill="#67e8f9" font-size="12">EVALUATE</text>
+      <text x="373.5" y="99" fill="#bfdbfe">API / UI</text>
+      <text x="212.5" y="165" fill="#cbd5e1" font-size="13">VERIFY</text>
+    </g>
+  </g>
+</svg>
