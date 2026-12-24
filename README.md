@@ -78,13 +78,7 @@ const kenneth = {
   <li>Predictive machine learning models</li>
 </ul>
 
-<h3>🏅 Little wins, big milestones</h3>
 
-<ul>
-  <li>🥇 CodeFest Database Champion 2026</li>
-  <li>🏅 CodeChum Grand Finalist, 4th Place</li>
-  <li>🎓 Consistent Dean's Lister</li>
-</ul>
 
 </td>
 
